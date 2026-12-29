@@ -14,7 +14,7 @@ cargo build --release
 
 #### Common
 
-- Rust (1.85.0 or later)
+- Rust (1.74.1 or later)
 
 #### FreeBSD
 
